@@ -1,0 +1,19 @@
+{
+  "protocol": "2025-11-25",
+  "tools": [
+    "compare_decimals",
+    "grade_answer",
+    "new_exercise",
+    "review_progress",
+    "search_materials"
+  ],
+  "comparison": {
+    "left": "0.08",
+    "right": "0.8",
+    "sign": "<"
+  },
+  "grade": "correct",
+  "review": "末尾补零",
+  "search": "hit",
+  "invalid_quiz_rejected": true
+}

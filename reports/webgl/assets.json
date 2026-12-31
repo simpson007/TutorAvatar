@@ -1,0 +1,93 @@
+{
+  "source": "TalkingHead v1.8.2 CC0 MPFB; unmodified upstream source SHA-1 Git blob: cd2ebbe1fe8bcbf3d5b2dfbf1262a7f76814e68f",
+  "sourceBytes": 36815920,
+  "optimizedBytes": 4760728,
+  "reductionPercent": 87.1,
+  "transforms": [
+    "EXT_meshopt_compression high; POSITION 16 bits, NORMAL 12 bits, UV 14 bits",
+    "WebP quality 88, effort 5, longest side 2048; alpha retained"
+  ],
+  "integrity": {
+    "meshCount": 8,
+    "nodes": 76,
+    "skinSignatures": 1,
+    "joints": 67,
+    "meshesWithTargets": 6,
+    "targetNamesChecked": true
+  },
+  "original": [
+    {
+      "name": "young_lightskinned_female_diffuse2",
+      "mime": "image/png",
+      "bytes": 3724137
+    },
+    {
+      "name": "female_casualsuit01_normal",
+      "mime": "image/png",
+      "bytes": 5744103
+    },
+    {
+      "name": "female_casualsuit01_diffuse",
+      "mime": "image/png",
+      "bytes": 3019656
+    },
+    {
+      "name": "brown_eye",
+      "mime": "image/png",
+      "bytes": 610817
+    },
+    {
+      "name": "ponytail01_diffuse",
+      "mime": "image/png",
+      "bytes": 3910782
+    },
+    {
+      "name": "teeth",
+      "mime": "image/png",
+      "bytes": 1799930
+    },
+    {
+      "name": "tongue01_diffuse",
+      "mime": "image/png",
+      "bytes": 625419
+    }
+  ],
+  "optimized": [
+    {
+      "name": "young_lightskinned_female_diffuse2",
+      "mime": "image/webp",
+      "bytes": 240040
+    },
+    {
+      "name": "female_casualsuit01_normal",
+      "mime": "image/webp",
+      "bytes": 229120
+    },
+    {
+      "name": "female_casualsuit01_diffuse",
+      "mime": "image/webp",
+      "bytes": 375612
+    },
+    {
+      "name": "brown_eye",
+      "mime": "image/webp",
+      "bytes": 67310
+    },
+    {
+      "name": "ponytail01_diffuse",
+      "mime": "image/webp",
+      "bytes": 1088768
+    },
+    {
+      "name": "teeth",
+      "mime": "image/webp",
+      "bytes": 159656
+    },
+    {
+      "name": "tongue01_diffuse",
+      "mime": "image/webp",
+      "bytes": 43046
+    }
+  ],
+  "caveat": "Position and normal/UV attributes are quantized. GPU texture MB is estimated from decoded RGBA pixels with a full mip chain, not queried device allocation."
+}

@@ -1,0 +1,8 @@
+{"query": "比较小数时先看哪一位？", "expected": "比较小数时先看哪一位", "actual": "比较小数时先看哪一位", "ms": 22.8}
+{"query": "为什么小数末尾可以补零？", "expected": "小数的性质与末尾补零", "actual": "小数的性质与末尾补零", "ms": 14.0}
+{"query": "为什么要对齐小数点？", "expected": "对齐小数点", "actual": "对齐小数点", "ms": 15.4}
+{"query": "小数位数多就大吗？", "expected": "位数越多就越大吗", "actual": "位数越多就越大吗", "ms": 21.2}
+{"query": "小数中哪一位表示角？", "expected": "小数和人民币", "actual": "小数和人民币", "ms": 12.6}
+{"query": "明天南京天气如何？", "expected": null, "actual": null, "ms": 13.6}
+{"query": "太阳距离地球多远？", "expected": null, "actual": null, "ms": 18.1}
+{"query": "小松鼠最喜欢吃什么？", "expected": null, "actual": null, "ms": 20.2}

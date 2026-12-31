@@ -1,0 +1,49 @@
+{
+  "environment": {
+    "platform": "darwin",
+    "node": "v20.20.2",
+    "chromium": "143.0.7499.4",
+    "viewport": "1360x900 CSS px",
+    "renderer": "Playwright Chromium; --enable-unsafe-swiftshader; WebGL2",
+    "audio": "same prerecorded 14-second local lecture; one run per variant"
+  },
+  "method": "Each model freshly loaded sequentially in the same browser context. Wait for first render, play the same first lecture, sample the rolling 60-second renderer window for 10 seconds. GPU memory is a decoded RGBA plus full mip-chain estimate, not queried physical VRAM. The 30 FPS model ceiling remains unchanged.",
+  "results": [
+    {
+      "asset": "original",
+      "transferBytes": 36815920,
+      "downloadMs": 1542,
+      "resourceTimingTransferBytes": 36816220,
+      "encodedBodyBytes": 36815920,
+      "firstRenderMs": 2377,
+      "fps": 11,
+      "frameIntervalP95Ms": 115.9,
+      "mainThreadSubmitP95Ms": 0.4,
+      "sampledFrames": 166,
+      "ratio": 0.7,
+      "drawCalls": 8,
+      "triangles": 83686,
+      "geometries": 20,
+      "threeTextureObjects": 17,
+      "estimatedTextureMiB": 181.3
+    },
+    {
+      "asset": "optimized",
+      "transferBytes": 4760728,
+      "downloadMs": 1372,
+      "resourceTimingTransferBytes": 4761028,
+      "encodedBodyBytes": 4760728,
+      "firstRenderMs": 1959,
+      "fps": 9,
+      "frameIntervalP95Ms": 179.3,
+      "mainThreadSubmitP95Ms": 0.5,
+      "sampledFrames": 142,
+      "ratio": 0.7,
+      "drawCalls": 8,
+      "triangles": 83686,
+      "geometries": 20,
+      "threeTextureObjects": 24,
+      "estimatedTextureMiB": 117.3
+    }
+  ]
+}

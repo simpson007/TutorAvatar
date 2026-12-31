@@ -1,0 +1,21 @@
+name: tutoravatar
+services:
+  knowledge:
+    image: pgvector/pgvector:pg17
+    environment:
+      POSTGRES_USER: tutor
+      POSTGRES_DB: tutor
+      POSTGRES_PASSWORD: ${TA_PASSWORD:?run scripts/knowledge.sh first}
+    ports: ['127.0.0.1:55477:5432']
+    volumes: ['library:/var/lib/postgresql/data']
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U tutor -d tutor']
+      interval: 2s
+      timeout: 3s
+      retries: 25
+  cache:
+    image: redis:7-alpine
+    command: ['redis-server', '--save', '', '--appendonly', 'no', '--maxmemory', '64mb', '--maxmemory-policy', 'allkeys-lru', '--requirepass', '${TA_PASSWORD}']
+    ports: ['127.0.0.1:56377:6379']
+volumes:
+  library:

@@ -1,0 +1,25 @@
+.DS_Store
+.env*
+!.env.example
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+dist/
+playwright-report/
+test-results/
+server/media/
+.runtime/
+
+.ruff_cache/
+
+# Local notes, runtime settings and locally installed model weights
+.local-notes/
+docs/10-*.md
+!docs/10-来源与许可.md
+*.env
+*.gguf
+*.safetensors
+*.pem
+*.key

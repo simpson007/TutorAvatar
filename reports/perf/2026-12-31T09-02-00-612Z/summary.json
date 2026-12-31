@@ -1,0 +1,183 @@
+{
+  "runId": "2026-12-31T09-02-00-612Z",
+  "full": true,
+  "warmupMs": 30000,
+  "sampleMs": 60000,
+  "viewport": {
+    "width": 1360,
+    "height": 900
+  },
+  "fpsCap": 30,
+  "frameColumns": [
+    "performanceNowMs",
+    "renderCpuMs",
+    "audioActive"
+  ],
+  "environment": {
+    "system": "darwin",
+    "release": "23.5.0",
+    "cpu": "Apple M1 Pro",
+    "node": "v24.11.1",
+    "chromium": "143.0.7499.4"
+  },
+  "results": [
+    {
+      "asset": "original",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+      "model": "/models/mpfb.glb",
+      "bytes": 36815920,
+      "resourceMs": 4184.899999976158,
+      "plays": 5,
+      "activeFrames": 326,
+      "firstRenderMs": 8068,
+      "buffer": [
+        508,
+        453
+      ],
+      "ratio": 1,
+      "calls": 8,
+      "triangles": 83686,
+      "elapsedMs": 60022,
+      "fps": 5.614607977075073,
+      "frameIntervalP95Ms": 447.9000000357628,
+      "longestGapMs": 1965.8999999761581,
+      "mainThreadSubmitP95Ms": 0.3999999761581421,
+      "sampledFrames": 338
+    },
+    {
+      "asset": "optimized",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+      "model": "/models/mpfb-optimized.glb",
+      "bytes": 4760728,
+      "resourceMs": 1342.3999999761581,
+      "plays": 5,
+      "activeFrames": 586,
+      "firstRenderMs": 2767,
+      "buffer": [
+        508,
+        453
+      ],
+      "ratio": 1,
+      "calls": 8,
+      "triangles": 83686,
+      "elapsedMs": 60065.60000002384,
+      "fps": 9.939133214348363,
+      "frameIntervalP95Ms": 113.79999995231628,
+      "longestGapMs": 298.0999999642372,
+      "mainThreadSubmitP95Ms": 0.3999999761581421,
+      "sampledFrames": 598
+    },
+    {
+      "asset": "optimized",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+      "model": "/models/mpfb-optimized.glb",
+      "bytes": 4760728,
+      "resourceMs": 1308,
+      "plays": 5,
+      "activeFrames": 591,
+      "firstRenderMs": 2673,
+      "buffer": [
+        508,
+        453
+      ],
+      "ratio": 1,
+      "calls": 8,
+      "triangles": 83686,
+      "elapsedMs": 60029.19999998808,
+      "fps": 10.028452819629774,
+      "frameIntervalP95Ms": 110.10000002384186,
+      "longestGapMs": 415.19999998807907,
+      "mainThreadSubmitP95Ms": 0.3999999761581421,
+      "sampledFrames": 603
+    },
+    {
+      "asset": "original",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+      "model": "/models/mpfb.glb",
+      "bytes": 36815920,
+      "resourceMs": 1341.3999999761581,
+      "plays": 5,
+      "activeFrames": 604,
+      "firstRenderMs": 2763,
+      "buffer": [
+        508,
+        453
+      ],
+      "ratio": 1,
+      "calls": 8,
+      "triangles": 83686,
+      "elapsedMs": 60068.60000002384,
+      "fps": 10.23829421694123,
+      "frameIntervalP95Ms": 110.80000001192093,
+      "longestGapMs": 323.19999998807907,
+      "mainThreadSubmitP95Ms": 0.30000001192092896,
+      "sampledFrames": 616
+    },
+    {
+      "asset": "original",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+      "model": "/models/mpfb.glb",
+      "bytes": 36815920,
+      "resourceMs": 1341.199999988079,
+      "plays": 5,
+      "activeFrames": 588,
+      "firstRenderMs": 2695,
+      "buffer": [
+        508,
+        453
+      ],
+      "ratio": 1,
+      "calls": 8,
+      "triangles": 83686,
+      "elapsedMs": 60084.299999952316,
+      "fps": 9.969326429707516,
+      "frameIntervalP95Ms": 121.60000002384186,
+      "longestGapMs": 352.7999999523163,
+      "mainThreadSubmitP95Ms": 0.30000001192092896,
+      "sampledFrames": 600
+    },
+    {
+      "asset": "optimized",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+      "model": "/models/mpfb-optimized.glb",
+      "bytes": 4760728,
+      "resourceMs": 1347.9000000357628,
+      "plays": 5,
+      "activeFrames": 584,
+      "firstRenderMs": 2724,
+      "buffer": [
+        508,
+        453
+      ],
+      "ratio": 1,
+      "calls": 8,
+      "triangles": 83686,
+      "elapsedMs": 60039.30000001192,
+      "fps": 9.910175501711077,
+      "frameIntervalP95Ms": 111.60000002384186,
+      "longestGapMs": 288.7999999523163,
+      "mainThreadSubmitP95Ms": 0.3999999761581421,
+      "sampledFrames": 596
+    }
+  ],
+  "medians": [
+    {
+      "asset": "original",
+      "firstRenderMs": 2763,
+      "resourceMs": 1341.3999999761581,
+      "fps": 9.969326429707516,
+      "frameIntervalP95Ms": 121.60000002384186,
+      "mainThreadSubmitP95Ms": 0.30000001192092896,
+      "longestGapMs": 352.7999999523163
+    },
+    {
+      "asset": "optimized",
+      "firstRenderMs": 2724,
+      "resourceMs": 1342.3999999761581,
+      "fps": 9.939133214348363,
+      "frameIntervalP95Ms": 111.60000002384186,
+      "mainThreadSubmitP95Ms": 0.3999999761581421,
+      "longestGapMs": 298.0999999642372
+    }
+  ]
+}
